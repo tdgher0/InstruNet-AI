@@ -1,0 +1,260 @@
+{
+  "archive_member_fingerprint": "45741b1309f841ce4010989cc44066b6ba842d30385de5cda2f2c13a486fa866",
+  "splits": {
+    "train": [
+      "5f04798d-c7be-4b8a-90bd-1fcd9946e875",
+      "02ee37da-eea3-42b4-83bf-ab7f243afa13",
+      "cda46831-26d1-4dd8-ac50-6004d27d45dd",
+      "d4fe2408-c123-4739-93bb-22f558ae99d7",
+      "35a19148-49bf-451d-9a0e-5ab8e914c367",
+      "ca080447-fe99-4f6d-98c9-c69b68dacba3",
+      "63b68795-0076-476b-a917-dec9e89bf91e",
+      "312bec8d-1c61-43e0-924a-1fb87ddc3e41",
+      "cc7f7675-d3c8-4a49-a2d7-a8959b694004",
+      "05e7af85-9721-4b42-952a-ccd34feb6033",
+      "07fb2df2-91d6-458d-9230-9638b4edac08",
+      "2a3fd99d-c86f-4275-9321-ad7146364503",
+      "4cbd6c36-87a2-4d50-86e3-52d39b98fad3",
+      "6ce087b4-e571-4472-9be2-04b5340311c6",
+      "765d5131-afd9-4ad7-8786-8bef5705c1c2",
+      "afca84b2-0277-4b1b-8696-5f14543f338c",
+      "22ea41a3-1766-4a76-8071-380b27f1869a",
+      "43ca388d-3e62-4df2-b72d-abf407a7aa5a",
+      "72c6f013-11ea-4bf7-93b2-c6ef2c117718",
+      "87a5da23-f17b-44da-accf-c04832f81a14",
+      "06114cc2-e34d-4f8f-82d3-cf6981572f2f",
+      "a6bccb70-62b5-42aa-bfc9-3b0b886a2b2d",
+      "8f36f17f-c033-4c1b-a793-80dce43d507b",
+      "58efddfb-04b3-4951-858e-e7dbcfccfc21",
+      "9f581867-9f63-4ec4-8a43-e62c3c4230a6",
+      "8a6c9c1f-4865-404f-a805-1949de36a33c",
+      "664cc931-4e00-441e-9a78-e7a292515cea",
+      "bc1f2967-f834-43bd-aadc-95afc897cfe7",
+      "49478a32-483f-48d2-a594-d272b44bf587",
+      "7dd515b0-e218-425d-b8bf-a75056237d6a",
+      "fa46f72c-696d-45bc-bcc5-2b3305800565",
+      "89f2c781-5c67-4508-a2d6-236744b8c197",
+      "a0b9a4e4-51f5-4c98-a090-0317fb891056",
+      "30cfc60a-5a57-4000-a05e-65006c8f6f74",
+      "014f3712-293b-42af-9f29-0ed1785be792",
+      "ff486935-7ce2-4e23-8908-0ff5fcc50856",
+      "f9e58f4d-e361-4598-9c9a-d0a83529cc68",
+      "0f5fb60c-51d4-4618-871d-650c9e927b79",
+      "a56d9450-3a26-485c-8ac3-24b6b54e2c1d",
+      "97b07e0e-274e-4212-a66b-44210a48724d",
+      "95378cf3-e939-42e0-b486-ebf2ca951664",
+      "bb45cf1a-4c58-4fe3-88ea-97ef27527507",
+      "d45bb3a6-eb80-44b3-b2ef-56cc9d5b4914",
+      "6681f493-c996-424a-9bdb-c671912ea9db",
+      "9ac2612b-e25f-4d27-8d43-b957e7e5a74b",
+      "152d4f5d-4093-4fa4-a4a4-8a9b3502d89d",
+      "0d528a19-cb0f-4421-b250-444f9343e51c",
+      "e37cdb09-e648-4e9b-bc06-d178a964161c",
+      "bacbb01f-b877-4d62-8050-992f1d85543a",
+      "bbf40b5a-8ef9-4aec-a6c3-8b8706eb2ba0",
+      "4999a0bf-a753-4e0e-85b1-690259dabf96",
+      "cff5bcde-6a15-4c5b-b529-e1c528c46335",
+      "8ce11544-9a6f-4f1e-ac2f-fc10343f15c8",
+      "334ed0e5-1761-4ee9-9d39-a555eb9b64a0",
+      "7e74ce11-1603-440b-8794-b6e665b917e1",
+      "ad6c3742-e517-42eb-9dec-e74ed05387cc"
+    ],
+    "validation": [
+      "e4de8632-6f69-4c63-8081-f4c2b77b40df",
+      "2973adc9-6bf8-4422-9f7a-6fd0038eb565",
+      "4380ad97-2620-4419-a011-ddfa29a87f54",
+      "fac94d9a-59da-4f83-9027-3eafe082ad16",
+      "9ce23a79-20eb-431a-80d2-eda3260ef503",
+      "0a589d65-50a3-4999-8f16-b5b6199bceee",
+      "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d",
+      "c70471f9-9c4a-41c9-b8f8-20ac38847a8e",
+      "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "f40ffd10-4e8b-41e6-bd8a-971929ca9138",
+      "212bb137-fd01-465e-80f3-a890fb0ebcdd",
+      "3a6023c3-4cd8-46c0-a376-d353743648a9"
+    ],
+    "test": [
+      "f0c565c5-fc73-4da1-b979-0fac0167f671",
+      "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+      "825f697d-5fcd-4429-ba33-23163c726ca7",
+      "faad432d-6ad0-492d-96f1-321eeb9685b5",
+      "d072debf-ea5b-4e8a-a447-cc1868cfc5fa",
+      "0358fd1e-244a-4422-9a42-29b5d68f6e4b",
+      "322f4d9d-b0c9-4ab3-9e30-544a25331ffd",
+      "0e0d57cd-8662-4091-86d4-ed3e35d04ef6",
+      "6ceda40a-88bc-4e98-87c3-dd5c91725d41",
+      "28748b6e-6125-42f7-998d-2ad734e39b6c",
+      "2e5d996d-43f3-4359-b7c5-afebe9997556",
+      "bdcc429e-ed95-40d3-a1af-bad268d66b25"
+    ]
+  },
+  "windows_per_song_cap": 24,
+  "epochs": 8,
+  "selected_epoch": 8,
+  "seed": 42,
+  "stem_to_mix_rms_floor": 0.1,
+  "test_metrics": {
+    "original": {
+      "windows": 288,
+      "counts": {
+        "bass": {
+          "threshold": 0.6899999976158142,
+          "tp": 161,
+          "fn": 112,
+          "fp": 2,
+          "tn": 13,
+          "non_quiet": {
+            "tp": 161,
+            "fn": 112,
+            "fp": 2,
+            "tn": 0
+          }
+        },
+        "drums": {
+          "threshold": 0.5,
+          "tp": 235,
+          "fn": 30,
+          "fp": 3,
+          "tn": 20,
+          "non_quiet": {
+            "tp": 235,
+            "fn": 30,
+            "fp": 3,
+            "tn": 7
+          }
+        }
+      }
+    },
+    "stem_omission": {
+      "windows": 528,
+      "counts": {
+        "bass": {
+          "threshold": 0.6899999976158142,
+          "tp": 205,
+          "fn": 59,
+          "fp": 59,
+          "tn": 205,
+          "non_quiet": {
+            "tp": 205,
+            "fn": 59,
+            "fp": 59,
+            "tn": 205
+          }
+        },
+        "drums": {
+          "threshold": 0.5,
+          "tp": 238,
+          "fn": 26,
+          "fp": 144,
+          "tn": 120,
+          "non_quiet": {
+            "tp": 238,
+            "fn": 26,
+            "fp": 144,
+            "tn": 120
+          }
+        }
+      }
+    }
+  },
+  "baseline_test_metrics": {
+    "original": {
+      "windows": 288,
+      "counts": {
+        "bass": {
+          "threshold": 0.7699999809265137,
+          "tp": 122,
+          "fn": 151,
+          "fp": 1,
+          "tn": 14,
+          "non_quiet": {
+            "tp": 122,
+            "fn": 151,
+            "fp": 1,
+            "tn": 1
+          }
+        },
+        "drums": {
+          "threshold": 0.6100000143051147,
+          "tp": 137,
+          "fn": 128,
+          "fp": 3,
+          "tn": 20,
+          "non_quiet": {
+            "tp": 137,
+            "fn": 128,
+            "fp": 3,
+            "tn": 7
+          }
+        }
+      }
+    },
+    "stem_omission": {
+      "windows": 528,
+      "counts": {
+        "bass": {
+          "threshold": 0.7699999809265137,
+          "tp": 138,
+          "fn": 126,
+          "fp": 59,
+          "tn": 205,
+          "non_quiet": {
+            "tp": 138,
+            "fn": 126,
+            "fp": 59,
+            "tn": 205
+          }
+        },
+        "drums": {
+          "threshold": 0.6100000143051147,
+          "tp": 172,
+          "fn": 92,
+          "fp": 104,
+          "tn": 160,
+          "non_quiet": {
+            "tp": 172,
+            "fn": 92,
+            "fp": 104,
+            "tn": 160
+          }
+        }
+      }
+    }
+  },
+  "promotion": {
+    "eligible": false,
+    "reasons": [
+      "No independent, listening-verified track-level evaluation"
+    ]
+  },
+  "baseline_checkpoint_sha256": "1ecc005f83ac391d9544a9b7d95463a6b3322904067695d1cc0dc29307433ae1",
+  "baseline_splits": {
+    "train": [
+      "fac94d9a-59da-4f83-9027-3eafe082ad16",
+      "9ce23a79-20eb-431a-80d2-eda3260ef503",
+      "0a589d65-50a3-4999-8f16-b5b6199bceee",
+      "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d",
+      "c70471f9-9c4a-41c9-b8f8-20ac38847a8e",
+      "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "f40ffd10-4e8b-41e6-bd8a-971929ca9138",
+      "212bb137-fd01-465e-80f3-a890fb0ebcdd",
+      "3a6023c3-4cd8-46c0-a376-d353743648a9",
+      "5f04798d-c7be-4b8a-90bd-1fcd9946e875",
+      "02ee37da-eea3-42b4-83bf-ab7f243afa13",
+      "cda46831-26d1-4dd8-ac50-6004d27d45dd",
+      "d4fe2408-c123-4739-93bb-22f558ae99d7",
+      "35a19148-49bf-451d-9a0e-5ab8e914c367"
+    ],
+    "validation": [
+      "e4de8632-6f69-4c63-8081-f4c2b77b40df",
+      "2973adc9-6bf8-4422-9f7a-6fd0038eb565",
+      "4380ad97-2620-4419-a011-ddfa29a87f54"
+    ],
+    "test": [
+      "f0c565c5-fc73-4da1-b979-0fac0167f671",
+      "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+      "825f697d-5fcd-4429-ba33-23163c726ca7"
+    ]
+  },
+  "checkpoint_sha256": "59386a398f4cc313c85b99a93fd95c39d9b5d14ec5d8683fec94da2b008865f5"
+}

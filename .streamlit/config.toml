@@ -1,0 +1,12 @@
+[theme]
+base = "dark"
+primaryColor = "#A64B0B"
+backgroundColor = "#151413"
+secondaryBackgroundColor = "#24211E"
+textColor = "#FFF5E8"
+linkColor = "#FFC378"
+linkUnderline = true
+borderColor = "#79685A"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+chartCategoricalColors = ["#FFB65C", "#D2B9FF"]

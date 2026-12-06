@@ -1,0 +1,173 @@
+{
+  "archive_member_fingerprint": "45741b1309f841ce4010989cc44066b6ba842d30385de5cda2f2c13a486fa866",
+  "splits": {
+    "train": [
+      "fac94d9a-59da-4f83-9027-3eafe082ad16",
+      "9ce23a79-20eb-431a-80d2-eda3260ef503",
+      "0a589d65-50a3-4999-8f16-b5b6199bceee",
+      "f76e2c13-9a9a-4cac-b6dd-45b5111aac6d",
+      "c70471f9-9c4a-41c9-b8f8-20ac38847a8e",
+      "49ed7cef-8ffb-4833-bc96-6df7b8ff5b43",
+      "f40ffd10-4e8b-41e6-bd8a-971929ca9138",
+      "212bb137-fd01-465e-80f3-a890fb0ebcdd",
+      "3a6023c3-4cd8-46c0-a376-d353743648a9",
+      "5f04798d-c7be-4b8a-90bd-1fcd9946e875",
+      "02ee37da-eea3-42b4-83bf-ab7f243afa13",
+      "cda46831-26d1-4dd8-ac50-6004d27d45dd",
+      "d4fe2408-c123-4739-93bb-22f558ae99d7",
+      "35a19148-49bf-451d-9a0e-5ab8e914c367"
+    ],
+    "validation": [
+      "e4de8632-6f69-4c63-8081-f4c2b77b40df",
+      "2973adc9-6bf8-4422-9f7a-6fd0038eb565",
+      "4380ad97-2620-4419-a011-ddfa29a87f54"
+    ],
+    "test": [
+      "f0c565c5-fc73-4da1-b979-0fac0167f671",
+      "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+      "825f697d-5fcd-4429-ba33-23163c726ca7"
+    ]
+  },
+  "windows_per_song_cap": 24,
+  "epochs": 8,
+  "selected_epoch": 7,
+  "seed": 42,
+  "stem_to_mix_rms_floor": 0.1,
+  "test_metrics": {
+    "original": {
+      "windows": 72,
+      "counts": {
+        "bass": {
+          "threshold": 0.7699999809265137,
+          "tp": 45,
+          "fn": 23,
+          "fp": 0,
+          "tn": 4,
+          "non_quiet": {
+            "tp": 45,
+            "fn": 23,
+            "fp": 0,
+            "tn": 0
+          }
+        },
+        "drums": {
+          "threshold": 0.6100000143051147,
+          "tp": 19,
+          "fn": 49,
+          "fp": 0,
+          "tn": 4,
+          "non_quiet": {
+            "tp": 19,
+            "fn": 49,
+            "fp": 0,
+            "tn": 0
+          }
+        }
+      }
+    },
+    "stem_omission": {
+      "windows": 136,
+      "counts": {
+        "bass": {
+          "threshold": 0.7699999809265137,
+          "tp": 49,
+          "fn": 19,
+          "fp": 10,
+          "tn": 58,
+          "non_quiet": {
+            "tp": 49,
+            "fn": 19,
+            "fp": 10,
+            "tn": 58
+          }
+        },
+        "drums": {
+          "threshold": 0.6100000143051147,
+          "tp": 45,
+          "fn": 23,
+          "fp": 10,
+          "tn": 58,
+          "non_quiet": {
+            "tp": 45,
+            "fn": 23,
+            "fp": 10,
+            "tn": 58
+          }
+        }
+      }
+    }
+  },
+  "baseline_test_metrics": {
+    "original": {
+      "windows": 72,
+      "counts": {
+        "bass": {
+          "threshold": 0.800000011920929,
+          "tp": 48,
+          "fn": 20,
+          "fp": 0,
+          "tn": 4,
+          "non_quiet": {
+            "tp": 48,
+            "fn": 20,
+            "fp": 0,
+            "tn": 0
+          }
+        },
+        "drums": {
+          "threshold": 0.5600000023841858,
+          "tp": 14,
+          "fn": 54,
+          "fp": 0,
+          "tn": 4,
+          "non_quiet": {
+            "tp": 14,
+            "fn": 54,
+            "fp": 0,
+            "tn": 0
+          }
+        }
+      }
+    },
+    "stem_omission": {
+      "windows": 136,
+      "counts": {
+        "bass": {
+          "threshold": 0.800000011920929,
+          "tp": 49,
+          "fn": 19,
+          "fp": 15,
+          "tn": 53,
+          "non_quiet": {
+            "tp": 49,
+            "fn": 19,
+            "fp": 15,
+            "tn": 53
+          }
+        },
+        "drums": {
+          "threshold": 0.5600000023841858,
+          "tp": 33,
+          "fn": 35,
+          "fp": 5,
+          "tn": 63,
+          "non_quiet": {
+            "tp": 33,
+            "fn": 35,
+            "fp": 5,
+            "tn": 63
+          }
+        }
+      }
+    }
+  },
+  "promotion": {
+    "eligible": false,
+    "reasons": [
+      "bass: original mixes lack audible positive or negative support",
+      "drums: original mixes lack audible positive or negative support",
+      "No independent, listening-verified track-level evaluation"
+    ]
+  },
+  "checkpoint_sha256": "1ecc005f83ac391d9544a9b7d95463a6b3322904067695d1cc0dc29307433ae1"
+}

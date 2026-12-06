@@ -1,0 +1,196 @@
+{
+  "validation_omission_false_alarm_budget": 0.25,
+  "windows_per_song_cap": 24,
+  "validation_songs": [
+    "3c3b5fdb-f15e-4ba4-884a-b083ce2426c6",
+    "2dc237cd-1637-46f0-8f58-ca68dc6f6031",
+    "046ab651-a333-46e1-9d27-ab14ee036c42",
+    "8427760a-b82e-4136-8f12-dfd53cad9bc9",
+    "24f8a652-0168-4702-8725-42f9924e6729",
+    "06bfc6e7-e5ac-4827-bf8e-ffaf1675872f",
+    "553048ce-7afd-4e0e-b4cb-4896620287a1",
+    "89c515c9-5e93-4cb4-9806-20432d2d074d"
+  ],
+  "test_songs": [
+    "f0c565c5-fc73-4da1-b979-0fac0167f671",
+    "045dcfd1-e960-4332-80cc-fdacc4a7c6a7",
+    "825f697d-5fcd-4429-ba33-23163c726ca7",
+    "faad432d-6ad0-492d-96f1-321eeb9685b5",
+    "d072debf-ea5b-4e8a-a447-cc1868cfc5fa",
+    "0358fd1e-244a-4422-9a42-29b5d68f6e4b",
+    "322f4d9d-b0c9-4ab3-9e30-544a25331ffd",
+    "0e0d57cd-8662-4091-86d4-ed3e35d04ef6",
+    "6ceda40a-88bc-4e98-87c3-dd5c91725d41",
+    "28748b6e-6125-42f7-998d-2ad734e39b6c",
+    "2e5d996d-43f3-4359-b7c5-afebe9997556",
+    "bdcc429e-ed95-40d3-a1af-bad268d66b25"
+  ],
+  "models": {
+    "baseline": {
+      "checkpoint_sha256": "59386a398f4cc313c85b99a93fd95c39d9b5d14ec5d8683fec94da2b008865f5",
+      "validation": {
+        "bass": {
+          "threshold": 0.7390000224113464,
+          "original_hits": 126,
+          "original_positives": 184,
+          "omission_false_alarms": 45,
+          "omission_negatives": 180
+        },
+        "drums": {
+          "threshold": 0.628000020980835,
+          "original_hits": 134,
+          "original_positives": 180,
+          "omission_false_alarms": 45,
+          "omission_negatives": 180
+        }
+      },
+      "test": {
+        "original": {
+          "windows": 288,
+          "counts": {
+            "bass": {
+              "threshold": 0.7390000224113464,
+              "tp": 147,
+              "fn": 126,
+              "fp": 2,
+              "tn": 13,
+              "non_quiet": {
+                "tp": 147,
+                "fn": 126,
+                "fp": 2,
+                "tn": 0
+              }
+            },
+            "drums": {
+              "threshold": 0.628000020980835,
+              "tp": 206,
+              "fn": 59,
+              "fp": 0,
+              "tn": 23,
+              "non_quiet": {
+                "tp": 206,
+                "fn": 59,
+                "fp": 0,
+                "tn": 10
+              }
+            }
+          }
+        },
+        "stem_omission": {
+          "windows": 528,
+          "counts": {
+            "bass": {
+              "threshold": 0.7390000224113464,
+              "tp": 182,
+              "fn": 82,
+              "fp": 48,
+              "tn": 216,
+              "non_quiet": {
+                "tp": 182,
+                "fn": 82,
+                "fp": 48,
+                "tn": 216
+              }
+            },
+            "drums": {
+              "threshold": 0.628000020980835,
+              "tp": 223,
+              "fn": 41,
+              "fp": 97,
+              "tn": 167,
+              "non_quiet": {
+                "tp": 223,
+                "fn": 41,
+                "fp": 97,
+                "tn": 167
+              }
+            }
+          }
+        }
+      }
+    },
+    "candidate": {
+      "checkpoint_sha256": "65065a58d28161af169ebd6cd5565888dcc2d1b848230e04e67415621c1c25bc",
+      "validation": {
+        "bass": {
+          "threshold": 0.597000002861023,
+          "original_hits": 158,
+          "original_positives": 184,
+          "omission_false_alarms": 43,
+          "omission_negatives": 180
+        },
+        "drums": {
+          "threshold": 0.43299999833106995,
+          "original_hits": 161,
+          "original_positives": 180,
+          "omission_false_alarms": 43,
+          "omission_negatives": 180
+        }
+      },
+      "test": {
+        "original": {
+          "windows": 288,
+          "counts": {
+            "bass": {
+              "threshold": 0.597000002861023,
+              "tp": 183,
+              "fn": 90,
+              "fp": 2,
+              "tn": 13,
+              "non_quiet": {
+                "tp": 183,
+                "fn": 90,
+                "fp": 2,
+                "tn": 0
+              }
+            },
+            "drums": {
+              "threshold": 0.43299999833106995,
+              "tp": 229,
+              "fn": 36,
+              "fp": 2,
+              "tn": 21,
+              "non_quiet": {
+                "tp": 229,
+                "fn": 36,
+                "fp": 2,
+                "tn": 8
+              }
+            }
+          }
+        },
+        "stem_omission": {
+          "windows": 528,
+          "counts": {
+            "bass": {
+              "threshold": 0.597000002861023,
+              "tp": 212,
+              "fn": 52,
+              "fp": 71,
+              "tn": 193,
+              "non_quiet": {
+                "tp": 212,
+                "fn": 52,
+                "fp": 71,
+                "tn": 193
+              }
+            },
+            "drums": {
+              "threshold": 0.43299999833106995,
+              "tp": 233,
+              "fn": 31,
+              "fp": 101,
+              "tn": 163,
+              "non_quiet": {
+                "tp": 233,
+                "fn": 31,
+                "fp": 101,
+                "tn": 163
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

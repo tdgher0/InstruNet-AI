@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models/
+reports/
+*.pt
+*.pth
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
