@@ -7,7 +7,8 @@ shows their detection scores over time, and exports JSON and PDF. A window
 can contain bass, drums, both, or neither.
 
 See the [evaluation summary and benchmark data](evaluation/README.md)
-and the [security policy](SECURITY.md).
+and the [security policy](SECURITY.md). The [dataset source](#dataset-source)
+includes the download and paper citation.
 
 ### CI and releases
 
@@ -96,14 +97,27 @@ On **Analyze**, choose which instruments to show, adjust the timeline range,
 or open the chart in full screen from its menu. The window scores are also
 available as a table. PDF and JSON downloads include the complete analysis.
 
-The single dataset for this build is
-[SDXDB23_Bleeding](https://music.ai/research/#datasets). The downloaded
-`sdxdb23_bleeding_v1.0.zip` contains 203 song IDs, each with `bass.wav`,
+### Dataset source
+
+The bass-and-drums demo uses **SDXDB23_Bleeding v1.0**, introduced for
+the Sound Demixing Challenge 2023 Music Demixing Track and available from
+[Music AI's dataset page](https://music.ai/research/#datasets).
+
+**Citation** — Fabbro, G., et al. (2024). *The Sound Demixing Challenge
+2023 – Music Demixing Track*. Transactions of the International Society
+for Music Information Retrieval, 7(1), 63–84.
+[DOI 10.5334/tismir.171](https://doi.org/10.5334/tismir.171).
+
+The archive `sdxdb23_bleeding_v1.0.zip` contains 203 song IDs, each with `bass.wav`,
 `drums.wav`, `vocals.wav`, and `other.wav`. Use all four stems to reconstruct
 mixes. Only bass and drums provide target labels. The dataset contains
 simulated bleed. This evaluation uses RMS-based activity labels from the
 dataset stems. It measures agreement with those labels and skips manual
 listening review.
+
+Download the archive from the publisher and follow its dataset terms.
+This repository contains code and evaluation summaries. The archive,
+recordings, and model weights are kept separately.
 
 - Assign whole song IDs to train, validation, and test before creating clips.
   The ZIP has no artist metadata. Record that limitation when reporting the split.

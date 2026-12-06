@@ -6,13 +6,16 @@ document its limitations.
 
 ## Dataset and methods
 
-SDXDB23_Bleeding provides bass, drums, vocals, and other stems. We
+SDXDB23_Bleeding v1.0 provides bass, drums, vocals, and other stems. We
 reconstructed mixes and labeled bass and drum activity using each stem's
 RMS level relative to the mix. Songs stayed together when creating splits.
 The demo checkpoint used 56 training songs, 12 validation songs, and 12
 test songs. The clip test includes 288 original windows and 528
 stem-omission windows. Three of its test songs had previously appeared
 in the smaller checkpoint's evaluation.
+
+See the [dataset source and citation](../README.md#dataset-source) for the
+publisher's download page and the paper that introduced the dataset.
 
 Removing a target stem produces a control for that target. Residual
 bleed can remain in the other stems. Omission detections measure
